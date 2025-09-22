@@ -1,0 +1,79 @@
+body{
+    padding: 0%;
+    margin: 0%;
+}
+.mylogos{
+    background-color: white;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+}
+.mylogos img{
+    width: 100px;
+}
+.aboutflo{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 30px;
+    background-color: black;
+    color: white;
+    padding-bottom: 60PX;
+    margin-top: 20PX;
+    margin-bottom: 50px;
+}
+.aboutflo p{
+    font-size: larger;
+    padding-top: 20px;
+}
+.aboutflo h1{
+    padding-top: 15px;
+}
+.terms{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    color: white;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.cond{
+    padding-top: 190px;
+    text-align: center;
+}
+.privacy{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    margin-top: 30px;
+}
+.policy{
+    padding-top: 90px;
+    padding-left: 25px;
+}
+.footer{
+    background-color: #a77d83da;
+    background-size: contain;
+}
+button{
+    background-color: black;
+    color: white;
+    transition: all .40s;
+    font-size: large;
+    border-radius: 20px;
+    width: 150px;
+}
+button:hover{
+    transform: scale(0.90);
+}
+.foot{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+.thefirst h5{
+    padding-left: 20px;
+}

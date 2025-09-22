@@ -1,0 +1,17 @@
+body{
+    background-color: black;
+    scroll-behavior: smooth;
+    color: white;
+}
+.big{
+    font-family: 'Times New Roman', Times, serif;
+}
+.small{
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+}
+.toosmall{
+    font-size: larger;
+    padding-left: 30px;
+}
